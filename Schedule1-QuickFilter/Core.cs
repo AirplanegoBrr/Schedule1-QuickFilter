@@ -41,9 +41,9 @@ namespace Schedule1_QuickFilter {
         public override void OnLateUpdate() {
             // Item mover
 
-            bool grabVanPushShelfFilterKey = Input.GetKeyUp(moveFilteredKey);
-            bool grabVanPushShelfKey = Input.GetKeyUp(moveKey);
-            bool grabShelfKey = Input.GetKeyUp(grabKey);
+            bool grabVanPushShelfFilterKey = Input.GetKeyDown(moveFilteredKey);
+            bool grabVanPushShelfKey = Input.GetKeyDown(moveKey);
+            bool grabShelfKey = Input.GetKeyDown(grabKey);
 
             if (!(grabVanPushShelfFilterKey || grabVanPushShelfKey || grabShelfKey)) { return; }
             LoggerInstance.Msg("Valid key pressed!");
